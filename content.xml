@@ -1,0 +1,1026 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202611280942232LCOAN</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261128094223EWY4MO</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Nueva York</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Mauroi</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796146501753</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>481f631a-cc1b-4926-9def-19abf5e33c20</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>481f631a-cc1b-4926-9def-19abf5e33c20</odePageId>
+      <odeBlockId>block-mx05tvze-lu2i5phfj</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>481f631a-cc1b-4926-9def-19abf5e33c20</odePageId>
+          <odeBlockId>block-mx05tvze-lu2i5phfj</odeBlockId>
+          <odeIdeviceId>idevice-1795855219751-aqg4ln1fe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure style="margin:1em 0;text-align:center"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_amk.jpg?width=800" alt="Vista de Manhattan, Nueva York" width="640" style="max-width:100%;height:auto"><figcaption><small>Vista de Manhattan, Nueva York. Foto: Wikimedia Commons.</small></figcaption></figure><div style="background:linear-gradient(90deg,#1F3A5F,#2B5C8A);color:#fff;padding:1.2em;border-radius:10px;text-align:center">
+<h2 style="color:#F7B500;margin:0">Nueva York</h2>
+<p style="font-size:1.2em;margin:.3em 0">La ciudad que nunca duerme</p>
+</div>
+<p style="text-align:center;margin-top:1em"><strong>Trabajo de exposición</strong><br>Autor: Mauro Sánchez Martínez</p>
+<div style="background:#FBE4E2;border-left:6px solid #D1342F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#D1342F">¿Qué vas a encontrar?</strong><br>La historia de la ciudad, sus cinco distritos, sus lugares más famosos, su economía y cultura, varias curiosidades y una actividad final para comprobar lo aprendido.</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795855219751-aqg4ln1fe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure style=\"margin:1em 0;text-align:center\"><img src=\"https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_amk.jpg?width=800\" alt=\"Vista de Manhattan, Nueva York\" width=\"640\" style=\"max-width:100%;height:auto\"><figcaption><small>Vista de Manhattan, Nueva York. Foto: Wikimedia Commons.</small></figcaption></figure><div style=\"background:linear-gradient(90deg,#1F3A5F,#2B5C8A);color:#fff;padding:1.2em;border-radius:10px;text-align:center\">\n<h2 style=\"color:#F7B500;margin:0\">Nueva York</h2>\n<p style=\"font-size:1.2em;margin:.3em 0\">La ciudad que nunca duerme</p>\n</div>\n<p style=\"text-align:center;margin-top:1em\"><strong>Trabajo de exposición</strong><br>Autor: Mauro Sánchez Martínez</p>\n<div style=\"background:#FBE4E2;border-left:6px solid #D1342F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#D1342F\">¿Qué vas a encontrar?</strong><br>La historia de la ciudad, sus cinco distritos, sus lugares más famosos, su economía y cultura, varias curiosidades y una actividad final para comprobar lo aprendido.</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-ec15xkyq-y6loltm80</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Datos básicos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Datos básicos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Datos básicos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-ec15xkyq-y6loltm80</odePageId>
+      <odeBlockId>block-j57n821k-0p3s3opca</odeBlockId>
+      <blockName>Ficha de la ciudad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-ec15xkyq-y6loltm80</odePageId>
+          <odeBlockId>block-j57n821k-0p3s3opca</odeBlockId>
+          <odeIdeviceId>idevice-1795856980994-bomduwzg5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin:1em 0"><div style="flex:1 1 140px;background:#1F3A5F;color:#fff;border-radius:10px;padding:14px;text-align:center"><div style="font-size:1.8em;font-weight:bold">+8 M</div><div>habitantes</div></div><div style="flex:1 1 140px;background:#1E9E8F;color:#fff;border-radius:10px;padding:14px;text-align:center"><div style="font-size:1.8em;font-weight:bold">783 km²</div><div>de superficie</div></div><div style="flex:1 1 140px;background:#E8702A;color:#fff;border-radius:10px;padding:14px;text-align:center"><div style="font-size:1.8em;font-weight:bold">5</div><div>distritos</div></div><div style="flex:1 1 140px;background:#6C4AB6;color:#fff;border-radius:10px;padding:14px;text-align:center"><div style="font-size:1.8em;font-weight:bold">1624</div><div>año de fundación</div></div></div><p>Nueva York (<em>New York City</em>) es la ciudad más poblada de Estados Unidos y una de las más conocidas del planeta. Está en la costa este, en el estado de Nueva York, en la desembocadura del río Hudson, donde el río se encuentra con el océano Atlántico. Su puerto natural fue clave para que creciera tan rápido.</p><table style="width:100%;border-collapse:collapse;margin:1em 0">
+<thead><tr><th style="background:#1F3A5F;color:#fff;padding:8px;text-align:left">Dato</th><th style="background:#1F3A5F;color:#fff;padding:8px;text-align:left">Información</th></tr></thead>
+<tbody>
+<tr><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">País</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Estados Unidos</td></tr>
+<tr><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Estado</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Nueva York</td></tr>
+<tr><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Población</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Más de 8 millones de habitantes (el área metropolitana supera los 20 millones)</td></tr>
+<tr><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Superficie</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Unos 783 km²</td></tr>
+<tr><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Idioma principal</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Inglés, aunque se hablan más de 200 idiomas</td></tr>
+<tr><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Distritos</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Manhattan, Brooklyn, Queens, El Bronx y Staten Island</td></tr>
+</tbody>
+</table><div style="background:#FFF4CC;border-left:6px solid #F7B500;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#8A6500">Ojo con el nombre</strong><br>No es la capital del país (lo es Washington D. C.), pero sí su mayor centro económico y cultural. Para no confundirla con el estado se le llama «ciudad de Nueva York».</div><figure style="margin:1em 0;text-align:center"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_panorama_under_clouds.jpg?width=800" alt="Panorámica de Manhattan" width="640" style="max-width:100%;height:auto"><figcaption><small>Panorámica de Manhattan. Foto: Wikimedia Commons.</small></figcaption></figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795856980994-bomduwzg5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"display:flex;flex-wrap:wrap;gap:12px;margin:1em 0\"><div style=\"flex:1 1 140px;background:#1F3A5F;color:#fff;border-radius:10px;padding:14px;text-align:center\"><div style=\"font-size:1.8em;font-weight:bold\">+8 M</div><div>habitantes</div></div><div style=\"flex:1 1 140px;background:#1E9E8F;color:#fff;border-radius:10px;padding:14px;text-align:center\"><div style=\"font-size:1.8em;font-weight:bold\">783 km²</div><div>de superficie</div></div><div style=\"flex:1 1 140px;background:#E8702A;color:#fff;border-radius:10px;padding:14px;text-align:center\"><div style=\"font-size:1.8em;font-weight:bold\">5</div><div>distritos</div></div><div style=\"flex:1 1 140px;background:#6C4AB6;color:#fff;border-radius:10px;padding:14px;text-align:center\"><div style=\"font-size:1.8em;font-weight:bold\">1624</div><div>año de fundación</div></div></div><p>Nueva York (<em>New York City</em>) es la ciudad más poblada de Estados Unidos y una de las más conocidas del planeta. Está en la costa este, en el estado de Nueva York, en la desembocadura del río Hudson, donde el río se encuentra con el océano Atlántico. Su puerto natural fue clave para que creciera tan rápido.</p><table style=\"width:100%;border-collapse:collapse;margin:1em 0\">\n<thead><tr><th style=\"background:#1F3A5F;color:#fff;padding:8px;text-align:left\">Dato</th><th style=\"background:#1F3A5F;color:#fff;padding:8px;text-align:left\">Información</th></tr></thead>\n<tbody>\n<tr><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">País</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Estados Unidos</td></tr>\n<tr><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Estado</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Nueva York</td></tr>\n<tr><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Población</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Más de 8 millones de habitantes (el área metropolitana supera los 20 millones)</td></tr>\n<tr><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Superficie</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Unos 783 km²</td></tr>\n<tr><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Idioma principal</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Inglés, aunque se hablan más de 200 idiomas</td></tr>\n<tr><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Distritos</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Manhattan, Brooklyn, Queens, El Bronx y Staten Island</td></tr>\n</tbody>\n</table><div style=\"background:#FFF4CC;border-left:6px solid #F7B500;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#8A6500\">Ojo con el nombre</strong><br>No es la capital del país (lo es Washington D. C.), pero sí su mayor centro económico y cultural. Para no confundirla con el estado se le llama «ciudad de Nueva York».</div><figure style=\"margin:1em 0;text-align:center\"><img src=\"https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_panorama_under_clouds.jpg?width=800\" alt=\"Panorámica de Manhattan\" width=\"640\" style=\"max-width:100%;height:auto\"><figcaption><small>Panorámica de Manhattan. Foto: Wikimedia Commons.</small></figcaption></figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-109q2i76-a3xxfozm9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Historia</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-109q2i76-a3xxfozm9</odePageId>
+      <odeBlockId>block-7f26u64z-zzevp7v7x</odeBlockId>
+      <blockName>Línea del tiempo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-109q2i76-a3xxfozm9</odePageId>
+          <odeBlockId>block-7f26u64z-zzevp7v7x</odeBlockId>
+          <odeIdeviceId>idevice-1795855215222-ihs62ejmk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La ciudad pasó de ser un pequeño puerto comercial a una metrópolis mundial en menos de 400 años.</p><table style="width:100%;border-collapse:collapse;margin:1em 0">
+<thead><tr><th style="background:#1F3A5F;color:#fff;padding:8px;text-align:left">Año</th><th style="background:#1F3A5F;color:#fff;padding:8px;text-align:left">Qué ocurrió</th></tr></thead>
+<tbody>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Antes de 1600</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">La zona estaba habitada por pueblos nativos, como los lenape.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1624</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Los holandeses fundan <strong>Nueva Ámsterdam</strong> como puesto comercial.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1664</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Los ingleses la conquistan y la renombran <strong>New York</strong>, en honor al duque de York.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1785-1790</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Es capital de Estados Unidos. En 1789 George Washington jura aquí como primer presidente.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1883</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Se inaugura el Puente de Brooklyn.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1886</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Se inaugura la Estatua de la Libertad, regalo de Francia.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1892</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Abre Ellis Island, puerta de entrada de millones de inmigrantes.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1898</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Los cinco distritos se unen y nace la Nueva York actual.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1904</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Se inaugura el metro.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">1931</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Se termina el Empire State Building.</td></tr>
+<tr><td style="background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">2001</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Atentados del 11 de septiembre; después se construye el One World Trade Center.</td></tr>
+</tbody>
+</table><div style="background:#DDF5F1;border-left:6px solid #1E9E8F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#1E9E8F">Mucho más que holandeses e ingleses</strong><br>Entre 1892 y 1954 pasaron por Ellis Island más de 12 millones de inmigrantes. Por eso hoy muchísimos estadounidenses tienen antepasados que llegaron por esta puerta.</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795855215222-ihs62ejmk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La ciudad pasó de ser un pequeño puerto comercial a una metrópolis mundial en menos de 400 años.</p><table style=\"width:100%;border-collapse:collapse;margin:1em 0\">\n<thead><tr><th style=\"background:#1F3A5F;color:#fff;padding:8px;text-align:left\">Año</th><th style=\"background:#1F3A5F;color:#fff;padding:8px;text-align:left\">Qué ocurrió</th></tr></thead>\n<tbody>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Antes de 1600</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">La zona estaba habitada por pueblos nativos, como los lenape.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1624</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Los holandeses fundan <strong>Nueva Ámsterdam</strong> como puesto comercial.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1664</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Los ingleses la conquistan y la renombran <strong>New York</strong>, en honor al duque de York.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1785-1790</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Es capital de Estados Unidos. En 1789 George Washington jura aquí como primer presidente.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1883</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Se inaugura el Puente de Brooklyn.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1886</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Se inaugura la Estatua de la Libertad, regalo de Francia.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1892</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Abre Ellis Island, puerta de entrada de millones de inmigrantes.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1898</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Los cinco distritos se unen y nace la Nueva York actual.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1904</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Se inaugura el metro.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">1931</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Se termina el Empire State Building.</td></tr>\n<tr><td style=\"background:#E8702A;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">2001</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Atentados del 11 de septiembre; después se construye el One World Trade Center.</td></tr>\n</tbody>\n</table><div style=\"background:#DDF5F1;border-left:6px solid #1E9E8F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#1E9E8F\">Mucho más que holandeses e ingleses</strong><br>Entre 1892 y 1954 pasaron por Ellis Island más de 12 millones de inmigrantes. Por eso hoy muchísimos estadounidenses tienen antepasados que llegaron por esta puerta.</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-7fvgzsz3-ifzpdit4m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Los cinco distritos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Los cinco distritos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Los cinco distritos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-7fvgzsz3-ifzpdit4m</odePageId>
+      <odeBlockId>block-cdr4vuzw-ncwmbv6hh</odeBlockId>
+      <blockName>Los cinco boroughs</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-7fvgzsz3-ifzpdit4m</odePageId>
+          <odeBlockId>block-cdr4vuzw-ncwmbv6hh</odeBlockId>
+          <odeIdeviceId>idevice-1795855045982-j4b3bpeh0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nueva York se organiza en cinco distritos (<em>boroughs</em>), cada uno con su propia personalidad. Se unieron en 1898 para formar una sola ciudad.</p><table style="width:100%;border-collapse:collapse;margin:1em 0">
+<thead><tr><th style="background:#1F3A5F;color:#fff;padding:8px;text-align:left">Distrito</th><th style="background:#1F3A5F;color:#fff;padding:8px;text-align:left">Rasgo principal</th><th style="background:#1F3A5F;color:#fff;padding:8px;text-align:left">Dato curioso</th></tr></thead>
+<tbody>
+<tr><td style="background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Manhattan</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Centro financiero, Times Square, Broadway, Central Park</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Es una isla y el corazón económico de la ciudad.</td></tr>
+<tr><td style="background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Brooklyn</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Barrios creativos, Puente de Brooklyn, mucha diversidad</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Es el distrito más poblado.</td></tr>
+<tr><td style="background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Queens</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">El distrito más diverso en idiomas, con los aeropuertos JFK y LaGuardia</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Es el más extenso de los cinco.</td></tr>
+<tr><td style="background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">El Bronx</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Cuna del hip hop, Yankee Stadium, Jardín Botánico</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Es el único situado en el continente; los demás están en islas.</td></tr>
+<tr><td style="background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Staten Island</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">El más tranquilo, conectado por el ferry gratuito</td><td style="background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd">Es el menos poblado y tiene mucha zona verde.</td></tr>
+</tbody>
+</table><div style="background:#FFF4CC;border-left:6px solid #F7B500;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#8A6500">¿Cómo moverse entre ellos?</strong><br>El metro, los autobuses, los puentes y el ferry de Staten Island conectan los distritos. El ferry es gratuito y pasa cerca de la Estatua de la Libertad.</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795855045982-j4b3bpeh0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nueva York se organiza en cinco distritos (<em>boroughs</em>), cada uno con su propia personalidad. Se unieron en 1898 para formar una sola ciudad.</p><table style=\"width:100%;border-collapse:collapse;margin:1em 0\">\n<thead><tr><th style=\"background:#1F3A5F;color:#fff;padding:8px;text-align:left\">Distrito</th><th style=\"background:#1F3A5F;color:#fff;padding:8px;text-align:left\">Rasgo principal</th><th style=\"background:#1F3A5F;color:#fff;padding:8px;text-align:left\">Dato curioso</th></tr></thead>\n<tbody>\n<tr><td style=\"background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Manhattan</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Centro financiero, Times Square, Broadway, Central Park</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Es una isla y el corazón económico de la ciudad.</td></tr>\n<tr><td style=\"background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Brooklyn</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Barrios creativos, Puente de Brooklyn, mucha diversidad</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Es el distrito más poblado.</td></tr>\n<tr><td style=\"background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Queens</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">El distrito más diverso en idiomas, con los aeropuertos JFK y LaGuardia</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Es el más extenso de los cinco.</td></tr>\n<tr><td style=\"background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">El Bronx</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Cuna del hip hop, Yankee Stadium, Jardín Botánico</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Es el único situado en el continente; los demás están en islas.</td></tr>\n<tr><td style=\"background:#1E9E8F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Staten Island</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">El más tranquilo, conectado por el ferry gratuito</td><td style=\"background:#E4ECF7;padding:8px;border-bottom:1px solid #ddd\">Es el menos poblado y tiene mucha zona verde.</td></tr>\n</tbody>\n</table><div style=\"background:#FFF4CC;border-left:6px solid #F7B500;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#8A6500\">¿Cómo moverse entre ellos?</strong><br>El metro, los autobuses, los puentes y el ferry de Staten Island conectan los distritos. El ferry es gratuito y pasa cerca de la Estatua de la Libertad.</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-xeemk8q2-z57lowyqn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Lugares emblemáticos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lugares emblemáticos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lugares emblemáticos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-xeemk8q2-z57lowyqn</odePageId>
+      <odeBlockId>block-x6j1uc9u-ouykv8kx5</odeBlockId>
+      <blockName>Imprescindibles</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-xeemk8q2-z57lowyqn</odePageId>
+          <odeBlockId>block-x6j1uc9u-ouykv8kx5</odeBlockId>
+          <odeIdeviceId>idevice-1795855813553-cr56oxusr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table style="width:100%;border-collapse:collapse;margin:1em 0">
+<thead><tr><th style="background:#D1342F;color:#fff;padding:8px;text-align:left">Lugar</th><th style="background:#D1342F;color:#fff;padding:8px;text-align:left">Qué hay que saber</th></tr></thead>
+<tbody>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Estatua de la Libertad</td><td style="background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd">Regalo de Francia, inaugurada en 1886. Obra del escultor Bartholdi, con estructura interior de Gustave Eiffel. Con el pedestal mide unos 93 m.</td></tr>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Empire State Building</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Rascacielos art déco de 102 pisos y 381 m (sin antena), terminado en 1931 en poco más de un año.</td></tr>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Central Park</td><td style="background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd">Más de 340 hectáreas en pleno Manhattan. Abrió en 1858 y es un parque diseñado, no natural.</td></tr>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Puente de Brooklyn</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Inaugurado en 1883, une Manhattan y Brooklyn sobre el East River. Mide casi 1,8 km.</td></tr>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Times Square</td><td style="background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd">El cruce de luces y pantallas más famoso del mundo. Cada Nochevieja cae allí la famosa bola.</td></tr>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">One World Trade Center</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Mide 541 m (1.776 pies, como el año de la independencia). Se abrió en 2014 junto al Memorial del 11-S.</td></tr>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">Museo Metropolitano (MET)</td><td style="background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd">Fundado en 1870, tiene más de 2 millones de obras de todas las épocas.</td></tr>
+<tr><td style="background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap">MoMA</td><td style="background:#fff;padding:8px;border-bottom:1px solid #ddd">Museo de Arte Moderno, abierto en 1929. Allí está «La noche estrellada» de Van Gogh.</td></tr>
+</tbody>
+</table><figure style="margin:1em 0;text-align:center"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty,_NY.jpg?width=800" alt="La Estatua de la Libertad, vista desde el ferry" width="640" style="max-width:100%;height:auto"><figcaption><small>La Estatua de la Libertad, vista desde el ferry. Foto: Wikimedia Commons.</small></figcaption></figure><figure style="margin:1em 0;text-align:center"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Empire_State_Building_(aerial_view).jpg?width=800" alt="Vista aérea del Empire State Building" width="420" style="max-width:100%;height:auto"><figcaption><small>Vista aérea del Empire State Building. Foto: Wikimedia Commons.</small></figcaption></figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795855813553-cr56oxusr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table style=\"width:100%;border-collapse:collapse;margin:1em 0\">\n<thead><tr><th style=\"background:#D1342F;color:#fff;padding:8px;text-align:left\">Lugar</th><th style=\"background:#D1342F;color:#fff;padding:8px;text-align:left\">Qué hay que saber</th></tr></thead>\n<tbody>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Estatua de la Libertad</td><td style=\"background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd\">Regalo de Francia, inaugurada en 1886. Obra del escultor Bartholdi, con estructura interior de Gustave Eiffel. Con el pedestal mide unos 93 m.</td></tr>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Empire State Building</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Rascacielos art déco de 102 pisos y 381 m (sin antena), terminado en 1931 en poco más de un año.</td></tr>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Central Park</td><td style=\"background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd\">Más de 340 hectáreas en pleno Manhattan. Abrió en 1858 y es un parque diseñado, no natural.</td></tr>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Puente de Brooklyn</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Inaugurado en 1883, une Manhattan y Brooklyn sobre el East River. Mide casi 1,8 km.</td></tr>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Times Square</td><td style=\"background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd\">El cruce de luces y pantallas más famoso del mundo. Cada Nochevieja cae allí la famosa bola.</td></tr>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">One World Trade Center</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Mide 541 m (1.776 pies, como el año de la independencia). Se abrió en 2014 junto al Memorial del 11-S.</td></tr>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">Museo Metropolitano (MET)</td><td style=\"background:#FBE4E2;padding:8px;border-bottom:1px solid #ddd\">Fundado en 1870, tiene más de 2 millones de obras de todas las épocas.</td></tr>\n<tr><td style=\"background:#1F3A5F;color:#fff;padding:8px;font-weight:bold;white-space:nowrap\">MoMA</td><td style=\"background:#fff;padding:8px;border-bottom:1px solid #ddd\">Museo de Arte Moderno, abierto en 1929. Allí está «La noche estrellada» de Van Gogh.</td></tr>\n</tbody>\n</table><figure style=\"margin:1em 0;text-align:center\"><img src=\"https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty,_NY.jpg?width=800\" alt=\"La Estatua de la Libertad, vista desde el ferry\" width=\"640\" style=\"max-width:100%;height:auto\"><figcaption><small>La Estatua de la Libertad, vista desde el ferry. Foto: Wikimedia Commons.</small></figcaption></figure><figure style=\"margin:1em 0;text-align:center\"><img src=\"https://commons.wikimedia.org/wiki/Special:FilePath/Empire_State_Building_(aerial_view).jpg?width=800\" alt=\"Vista aérea del Empire State Building\" width=\"420\" style=\"max-width:100%;height:auto\"><figcaption><small>Vista aérea del Empire State Building. Foto: Wikimedia Commons.</small></figcaption></figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-ayac7u7h-5tqq0rhyf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Economía y cultura</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Economía y cultura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Economía y cultura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-ayac7u7h-5tqq0rhyf</odePageId>
+      <odeBlockId>block-3qye614y-8rngg02mm</odeBlockId>
+      <blockName>Dinero, arte y diversidad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-ayac7u7h-5tqq0rhyf</odePageId>
+          <odeBlockId>block-3qye614y-8rngg02mm</odeBlockId>
+          <odeIdeviceId>idevice-1795856000510-ke2sv7p3l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background:#E4ECF7;border-left:6px solid #1F3A5F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#1F3A5F">Economía</strong><br><ul>
+<li><strong>Wall Street</strong> es el barrio financiero. La Bolsa de Nueva York nació en 1792 y es de las más importantes del mundo.</li>
+<li>Alberga las sedes de muchos bancos y grandes empresas internacionales.</li>
+<li>Es sede de las <strong>Naciones Unidas</strong>, cuyo edificio se inauguró a principios de los años 50.</li>
+</ul></div><div style="background:#FDE9DB;border-left:6px solid #E8702A;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#E8702A">Cultura y ocio</strong><br><ul>
+<li><strong>Broadway:</strong> unos 40 teatros en la zona de Times Square. El teatro musical es una gran industria.</li>
+<li>Museos de primer nivel: MET, MoMA, Guggenheim, Museo de Historia Natural...</li>
+<li>Cine, moda (la Semana de la Moda atrae a diseñadores de todo el mundo) y grandes medios de comunicación como The New York Times.</li>
+</ul></div><div style="background:#DDF5F1;border-left:6px solid #1E9E8F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#1E9E8F">Diversidad</strong><br>Más de un tercio de sus habitantes ha nacido fuera de Estados Unidos. Esto se nota en los barrios (Chinatown, Little Italy, Harlem...), en la comida y en los más de 200 idiomas que se hablan.</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795856000510-ke2sv7p3l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background:#E4ECF7;border-left:6px solid #1F3A5F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#1F3A5F\">Economía</strong><br><ul>\n<li><strong>Wall Street</strong> es el barrio financiero. La Bolsa de Nueva York nació en 1792 y es de las más importantes del mundo.</li>\n<li>Alberga las sedes de muchos bancos y grandes empresas internacionales.</li>\n<li>Es sede de las <strong>Naciones Unidas</strong>, cuyo edificio se inauguró a principios de los años 50.</li>\n</ul></div><div style=\"background:#FDE9DB;border-left:6px solid #E8702A;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#E8702A\">Cultura y ocio</strong><br><ul>\n<li><strong>Broadway:</strong> unos 40 teatros en la zona de Times Square. El teatro musical es una gran industria.</li>\n<li>Museos de primer nivel: MET, MoMA, Guggenheim, Museo de Historia Natural...</li>\n<li>Cine, moda (la Semana de la Moda atrae a diseñadores de todo el mundo) y grandes medios de comunicación como The New York Times.</li>\n</ul></div><div style=\"background:#DDF5F1;border-left:6px solid #1E9E8F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#1E9E8F\">Diversidad</strong><br>Más de un tercio de sus habitantes ha nacido fuera de Estados Unidos. Esto se nota en los barrios (Chinatown, Little Italy, Harlem...), en la comida y en los más de 200 idiomas que se hablan.</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-krqiodto-6kp5y1upe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curiosidades</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curiosidades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-krqiodto-6kp5y1upe</odePageId>
+      <odeBlockId>block-ldpt4odp-bjinuzqgh</odeBlockId>
+      <blockName>¿Sabías que...?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-krqiodto-6kp5y1upe</odePageId>
+          <odeBlockId>block-ldpt4odp-bjinuzqgh</odeBlockId>
+          <odeIdeviceId>idevice-1795856791521-sx0aqygzr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background:#FBE4E2;border-left:6px solid #D1342F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#D1342F">La Gran Manzana</strong><br>Su apodo «Big Apple» se popularizó en los años 20 gracias a un periodista de carreras de caballos. «La ciudad que nunca duerme» se debe a su actividad a cualquier hora.</div><div style="background:#E4ECF7;border-left:6px solid #1F3A5F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#1F3A5F">Metro 24 horas</strong><br>Su metro funciona las 24 horas del día y tiene unas 470 estaciones, una de las redes más grandes del mundo.</div><div style="background:#DDF5F1;border-left:6px solid #1E9E8F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#1E9E8F">Una estatua que cambió de color</strong><br>La Estatua de la Libertad era de color cobre brillante. Se volvió verde con los años por la oxidación del metal.</div><div style="background:#FDE9DB;border-left:6px solid #E8702A;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#E8702A">Un parque hecho a mano</strong><br>Central Park ocupa más de 340 hectáreas y fue diseñado por Olmsted y Vaux. Casi nada en él es natural: lagos, colinas y senderos se crearon a propósito.</div><div style="background:#ECE6F8;border-left:6px solid #6C4AB6;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#6C4AB6">Washington, presidente en Nueva York</strong><br>George Washington juró su cargo en 1789 en Federal Hall, en Manhattan, cuando la ciudad era la capital del país.</div><div style="background:#FFF4CC;border-left:6px solid #F7B500;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#8A6500">La bola de Nochevieja</strong><br>Desde principios del siglo XX, la bola de Times Square cae para dar la bienvenida al año nuevo ante miles de personas.</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795856791521-sx0aqygzr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background:#FBE4E2;border-left:6px solid #D1342F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#D1342F\">La Gran Manzana</strong><br>Su apodo «Big Apple» se popularizó en los años 20 gracias a un periodista de carreras de caballos. «La ciudad que nunca duerme» se debe a su actividad a cualquier hora.</div><div style=\"background:#E4ECF7;border-left:6px solid #1F3A5F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#1F3A5F\">Metro 24 horas</strong><br>Su metro funciona las 24 horas del día y tiene unas 470 estaciones, una de las redes más grandes del mundo.</div><div style=\"background:#DDF5F1;border-left:6px solid #1E9E8F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#1E9E8F\">Una estatua que cambió de color</strong><br>La Estatua de la Libertad era de color cobre brillante. Se volvió verde con los años por la oxidación del metal.</div><div style=\"background:#FDE9DB;border-left:6px solid #E8702A;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#E8702A\">Un parque hecho a mano</strong><br>Central Park ocupa más de 340 hectáreas y fue diseñado por Olmsted y Vaux. Casi nada en él es natural: lagos, colinas y senderos se crearon a propósito.</div><div style=\"background:#ECE6F8;border-left:6px solid #6C4AB6;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#6C4AB6\">Washington, presidente en Nueva York</strong><br>George Washington juró su cargo en 1789 en Federal Hall, en Manhattan, cuando la ciudad era la capital del país.</div><div style=\"background:#FFF4CC;border-left:6px solid #F7B500;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#8A6500\">La bola de Nochevieja</strong><br>Desde principios del siglo XX, la bola de Times Square cae para dar la bienvenida al año nuevo ante miles de personas.</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-8ohmcv0a-dsq7q5zrw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividad final</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-8ohmcv0a-dsq7q5zrw</odePageId>
+      <odeBlockId>block-gej08ka2-tmay9wnvy</odeBlockId>
+      <blockName>Comprueba lo aprendido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-8ohmcv0a-dsq7q5zrw</odePageId>
+          <odeBlockId>block-gej08ka2-tmay9wnvy</odeBlockId>
+          <odeIdeviceId>idevice-1795856785963-95irfvqbd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Responde a estas preguntas y pulsa el botón para comprobar tus respuestas.</p>
+<ol>
+<li>¿Cómo se llamaba Nueva York antes de 1664?</li>
+<li>¿Qué país regaló la Estatua de la Libertad?</li>
+<li>¿Cuántos distritos tiene la ciudad?</li>
+<li>Verdadero o falso: Nueva York es la capital de Estados Unidos.</li>
+<li>¿Qué distrito es el único situado en el continente?</li>
+<li>¿Qué río hay junto a Manhattan en cuya desembocadura está la ciudad?</li>
+<li>¿En qué año se inauguró el metro?</li>
+</ol>
+            <div class="iDevice_buttons feedback-button js-required">
+                <input type="button" class="feedbacktooglebutton" value="Ver respuestas">
+            </div>
+            <div class="feedback js-feedback js-hidden"><ol>
+<li><strong>Nueva Ámsterdam.</strong></li>
+<li><strong>Francia.</strong></li>
+<li><strong>Cinco:</strong> Manhattan, Brooklyn, Queens, El Bronx y Staten Island.</li>
+<li><strong>Falso.</strong> La capital es Washington D. C.</li>
+<li><strong>El Bronx.</strong></li>
+<li><strong>El río Hudson.</strong></li>
+<li><strong>1904.</strong></li>
+</ol></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795856785963-95irfvqbd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Responde a estas preguntas y pulsa el botón para comprobar tus respuestas.</p>\n<ol>\n<li>¿Cómo se llamaba Nueva York antes de 1664?</li>\n<li>¿Qué país regaló la Estatua de la Libertad?</li>\n<li>¿Cuántos distritos tiene la ciudad?</li>\n<li>Verdadero o falso: Nueva York es la capital de Estados Unidos.</li>\n<li>¿Qué distrito es el único situado en el continente?</li>\n<li>¿Qué río hay junto a Manhattan en cuya desembocadura está la ciudad?</li>\n<li>¿En qué año se inauguró el metro?</li>\n</ol>","textFeedbackInput":"Ver respuestas","textFeedbackTextarea":"<ol>\n<li><strong>Nueva Ámsterdam.</strong></li>\n<li><strong>Francia.</strong></li>\n<li><strong>Cinco:</strong> Manhattan, Brooklyn, Queens, El Bronx y Staten Island.</li>\n<li><strong>Falso.</strong> La capital es Washington D. C.</li>\n<li><strong>El Bronx.</strong></li>\n<li><strong>El río Hudson.</strong></li>\n<li><strong>1904.</strong></li>\n</ol>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-8twnguu8-c8bad969l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Conclusión y bibliografía</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Conclusión y bibliografía</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Conclusión y bibliografía</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-8twnguu8-c8bad969l</odePageId>
+      <odeBlockId>block-8ohfygwi-yvcegdgjs</odeBlockId>
+      <blockName>Para terminar</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-8twnguu8-c8bad969l</odePageId>
+          <odeBlockId>block-8ohfygwi-yvcegdgjs</odeBlockId>
+          <odeIdeviceId>idevice-1795855843446-79fbq2yz9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background:#E4ECF7;border-left:6px solid #1F3A5F;padding:.8em 1em;margin:1em 0;border-radius:6px"><strong style="color:#1F3A5F">Conclusión</strong><br>Nueva York nació como un pequeño asentamiento holandés y hoy es una de las ciudades más influyentes del planeta. Su mezcla de culturas, su economía, sus museos y sus lugares emblemáticos la convierten en un símbolo mundial y en un destino que miles de personas sueñan con visitar.</div><h3>Bibliografía</h3><ul>
+<li>Web oficial de la ciudad de Nueva York: <a href="https://www.nyc.gov" target="_blank" rel="noopener">nyc.gov</a></li>
+<li>Wikipedia: <a href="https://es.wikipedia.org/wiki/Nueva_York" target="_blank" rel="noopener">Nueva York</a></li>
+<li>Fotografías: Wikimedia Commons.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795855843446-79fbq2yz9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background:#E4ECF7;border-left:6px solid #1F3A5F;padding:.8em 1em;margin:1em 0;border-radius:6px\"><strong style=\"color:#1F3A5F\">Conclusión</strong><br>Nueva York nació como un pequeño asentamiento holandés y hoy es una de las ciudades más influyentes del planeta. Su mezcla de culturas, su economía, sus museos y sus lugares emblemáticos la convierten en un símbolo mundial y en un destino que miles de personas sueñan con visitar.</div><h3>Bibliografía</h3><ul>\n<li>Web oficial de la ciudad de Nueva York: <a href=\"https://www.nyc.gov\" target=\"_blank\" rel=\"noopener\">nyc.gov</a></li>\n<li>Wikipedia: <a href=\"https://es.wikipedia.org/wiki/Nueva_York\" target=\"_blank\" rel=\"noopener\">Nueva York</a></li>\n<li>Fotografías: Wikimedia Commons.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
